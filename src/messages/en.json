@@ -1,0 +1,142 @@
+{
+  "Metadata": {
+    "title": "Portable Cabins & Shipping Containers in Saudi Arabia | Qaswa",
+    "description": "Buy or sell portable cabins in Saudi Arabia. Qaswa supplies new and used shipping containers and builds custom cabins for offices, camps and project sites.",
+    "imageAlt": "Qaswa brand mark beside an illustrative portable site cabin"
+  },
+  "Common": {
+    "skipToContent": "Skip to main content",
+    "getQuote": "Get a Quote",
+    "requestQuote": "Request a Quote",
+    "whatsappUs": "WhatsApp Us",
+    "callNow": "Call Now",
+    "whatsapp": "WhatsApp",
+    "learnMore": "Learn more",
+    "newAndUsed": "New & Used",
+    "customBuilt": "Custom Built",
+    "saleAndPurchase": "Sale & Purchase",
+    "saudiArabia": "Saudi Arabia",
+    "rabighCity": "Rabigh City, Saudi Arabia",
+    "close": "Close",
+    "switchLanguage": "Switch language",
+    "langEn": "EN",
+    "langAr": "العربية"
+  },
+  "Nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "products": "Products",
+    "solutions": "Solutions",
+    "contact": "Contact",
+    "getQuote": "Get a Quote",
+    "menuTitle": "Navigation",
+    "directEnquiry": "Direct Site & Sales Enquiry"
+  },
+  "Hero": {
+    "eyebrow": "Saudi Arabia · New & Used",
+    "headlineLead": "Portable cabins",
+    "headlineAccent": "& shipping containers",
+    "whyBody": "Buy or sell used cabins, order new units, or commission a custom build for your site. We supply projects across Saudi Arabia from Rabigh.",
+    "imageAlt": "Portable site office with insulated walls and steel framing in an industrial yard",
+    "imageCaption": "Illustrative image",
+    "primaryCta": "Get a Quote"
+  },
+  "TrustStrip": {
+    "ariaLabel": "Core Qaswa capabilities"
+  },
+  "ServicesSection": {
+    "eyebrow": "Core Services",
+    "titleLead": "Three ways",
+    "titleRest": "we equip your project site.",
+    "subtitle": "From ready-made new and used cabins to heavy-duty shipping containers and custom fabrication tailored to your floor plan.",
+    "learnMore": "Request service quote"
+  },
+  "ProductsSection": {
+    "eyebrow": "Types We Manufacture & Supply",
+    "titleLead": "Modular units",
+    "titleRest": "for every site requirement.",
+    "subtitle": "Explore our eight core cabin and container configurations — available in custom-built new specifications or economical used stock.",
+    "requestQuote": "Request quote",
+    "quickSpecLabel": "Quick Specs",
+    "dimensionsLabel": "Format",
+    "availabilityLabel": "Stock",
+    "layoutLabel": "Layout"
+  },
+  "SolutionsSection": {
+    "eyebrow": "Operational Solutions",
+    "titleLead": "Purpose-built",
+    "titleRest": "for real Saudi operations.",
+    "subtitle": "Select an application below to see how Qaswa configures cabins and containers for camps, security, sanitation, retail and custom site facilities.",
+    "cta": "Enquire about this solution",
+    "keyCapabilities": "Key Specifications"
+  },
+  "ProcessSection": {
+    "eyebrow": "How It Works",
+    "titleLead": "From enquiry",
+    "titleRest": "to site delivery in four steps.",
+    "subtitle": "A straightforward, fast-moving procurement and fabrication workflow designed for busy contractors, camp managers and business owners."
+  },
+  "WhySection": {
+    "eyebrow": "Why Choose Us",
+    "titleLead": "Engineered",
+    "titleRest": "for durability, comfort & speed.",
+    "subtitle": "Built to last. Designed for comfort. Here is why contractors, site operators and businesses across Saudi Arabia work with Qaswa."
+  },
+  "UsedVsNew": {
+    "eyebrow": "Flexible Procurement",
+    "titleLead": "New fabrication",
+    "titleRest": "or budget-smart used stock.",
+    "subtitle": "Match your project timeline and budget with brand-new custom builds or inspected ready-to-deploy used units — plus we buy surplus cabins.",
+    "newBadge": "Made to Order & Brand New",
+    "newTitle": "New Units",
+    "newDesc": "Custom-manufactured portable cabins and single-trip shipping containers built to your exact floor plan, insulation grade and interior finish.",
+    "newPoints": {
+      "p1": "Tailored dimensions, partitions, doors, windows & electrical loads",
+      "p2": "Brand-new structural steel, insulated panels & clean modern interiors",
+      "p3": "Ideal for long-term camps, executive offices & branded food kiosks"
+    },
+    "newCta": "Quote a New Unit",
+    "usedBadge": "Fast Dispatch & Cost-Saving",
+    "usedTitle": "Used Units: Budget-Friendly",
+    "usedDesc": "Inspected pre-owned portable cabins and cargo-worthy shipping containers ready for rapid site mobilization — and we purchase your surplus cabins too.",
+    "usedPoints": {
+      "p1": "Lower upfront capital cost for temporary sites & storage yards",
+      "p2": "Immediate availability from stock for urgent project schedules",
+      "p3": "Have surplus cabins? We buy used portable cabins directly"
+    },
+    "usedCta": "Check Used Stock / Sell Units"
+  },
+  "TestimonialsSection": {
+    "eyebrow": "Client Feedback",
+    "titleLead": "Trusted across",
+    "titleRest": "contracting, camps & commerce.",
+    "subtitle": "Editable testimonial and partner slots ready for verified client references.",
+    "partnersLabel": "Sectors & Client Reference Slots (Editable)"
+  },
+  "FaqSection": {
+    "eyebrow": "Frequently Asked Questions",
+    "titleLead": "Clear answers",
+    "titleRest": "before you order.",
+    "subtitle": "Everything you need to know about cabin customization, new vs. used units, sizes, site preparation and delivery."
+  },
+  "CtaBand": {
+    "eyebrow": "Start Your Enquiry",
+    "title": "Ready to build your space?",
+    "subtitle": "Tell us the cabin type, shipping container size or custom layout you need — new or used — and our team in Rabigh will respond promptly.",
+    "primaryCta": "Request a Quote",
+    "secondaryCta": "WhatsApp Us"
+  },
+  "Footer": {
+    "tagline": "Built to last. Designed for comfort.",
+    "description": "We sell, buy and manufacture portable cabins and supply shipping containers, both new and used, for housing camps, offices, sites and operational needs in Saudi Arabia.",
+    "quickLinksTitle": "Quick Links",
+    "servicesTitle": "Core Services",
+    "contactTitle": "Contact & Location",
+    "phoneLabel": "Phone",
+    "emailLabel": "Email",
+    "addressLabel": "Address",
+    "copyright": "© 2026 Qaswa. All rights reserved.",
+    "locationNote": "Rabigh City, Kingdom of Saudi Arabia"
+  }
+}

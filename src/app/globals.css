@@ -1,26 +1,341 @@
 @import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  color-scheme: light;
+
+  /* Qaswa Surfaces — Light Theme Only */
+  --qaswa-white: #FFFFFF;
+  --qaswa-canvas: #F6F6F4;
+  --qaswa-canvas-alt: #F1F1EE;
+
+  /* Qaswa Brand System (derived from the 5-petal swirl & royal blue card) */
+  --qaswa-blue: #285248;
+  --qaswa-blue-hover: #1C3E35;
+  --qaswa-blue-tint: #E9EFEB;
+
+  --qaswa-orange: #A84A22;
+  --qaswa-orange-hover: #84391A;
+  --qaswa-orange-tint: #FFF1E8;
+
+  --qaswa-magenta: #D6247F;
+  --qaswa-magenta-tint: #FCEBF4;
+  --qaswa-amber: #F9B233;
+  --qaswa-amber-tint: #FFF8EA;
+  --qaswa-purple: #6B2FA0;
+
+  /* Qaswa Text & Borders */
+  --qaswa-ink: #182E27;
+  --qaswa-slate: #4B5551;
+  --qaswa-muted: #626C68;
+  --qaswa-border: #DDE3DD;
+
+  /* Active Font Stacks — automatically switch to IBM Plex Sans Arabic in RTL */
+  --font-heading-active: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+  --font-body-active: var(--font-inter), system-ui, -apple-system, sans-serif;
+
+  /* Radius Scale */
+  --radius-card: 0.625rem;
+  --radius-frame: 0.75rem;
+  --radius-media: 0.5rem;
+  --radius-pill: 999px;
+
+  /* Layered Soft Shadows */
+  --shadow-card: 0 12px 36px -16px rgba(15, 18, 34, 0.08), 0 2px 6px -1px rgba(15, 18, 34, 0.03);
+  --shadow-card-hover: 0 24px 60px -20px rgba(15, 18, 34, 0.16), 0 6px 16px -4px rgba(15, 18, 34, 0.06);
+  --shadow-float: 0 20px 60px -20px rgba(15, 18, 34, 0.15), 0 4px 16px -4px rgba(15, 18, 34, 0.05);
+  --shadow-hero-unit: 0 36px 80px -24px rgba(15, 18, 34, 0.22), 0 12px 28px -10px rgba(43, 58, 158, 0.12);
+  --shadow-cta-orange: 0 14px 30px -8px rgba(242, 106, 33, 0.42);
+  --shadow-nav: 0 12px 32px -16px rgba(15, 18, 34, 0.1);
+
+  /* shadcn/ui Primitives Restyled to Qaswa Light System */
+  --background: var(--qaswa-white);
+  --foreground: var(--qaswa-ink);
+  --card: var(--qaswa-white);
+  --card-foreground: var(--qaswa-ink);
+  --popover: var(--qaswa-white);
+  --popover-foreground: var(--qaswa-ink);
+  --primary: var(--qaswa-blue);
+  --primary-foreground: var(--qaswa-white);
+  --secondary: var(--qaswa-blue-tint);
+  --secondary-foreground: var(--qaswa-blue);
+  --muted: var(--qaswa-canvas);
+  --muted-foreground: var(--qaswa-muted);
+  --accent: var(--qaswa-orange-tint);
+  --accent-foreground: var(--qaswa-orange);
+  --destructive: #DC2626;
+  --border: var(--qaswa-border);
+  --input: var(--qaswa-border);
+  --ring: var(--qaswa-blue);
+  --radius: 1.5rem;
+}
+
+html[dir="rtl"],
+html[lang="ar"] {
+  --font-heading-active: var(--font-arabic), system-ui, sans-serif;
+  --font-body-active: var(--font-arabic), system-ui, sans-serif;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+
+  --color-surface: var(--qaswa-white);
+  --color-canvas: var(--qaswa-canvas);
+  --color-canvas-alt: var(--qaswa-canvas-alt);
+
+  --color-brand-blue: var(--qaswa-blue);
+  --color-brand-blue-hover: var(--qaswa-blue-hover);
+  --color-brand-blue-tint: var(--qaswa-blue-tint);
+
+  --color-brand-orange: var(--qaswa-orange);
+  --color-brand-orange-hover: var(--qaswa-orange-hover);
+  --color-brand-orange-tint: var(--qaswa-orange-tint);
+
+  --color-brand-magenta: var(--qaswa-magenta);
+  --color-brand-magenta-tint: var(--qaswa-magenta-tint);
+  --color-brand-amber: var(--qaswa-amber);
+  --color-brand-amber-tint: var(--qaswa-amber-tint);
+  --color-brand-purple: var(--qaswa-purple);
+
+  --color-ink: var(--qaswa-ink);
+  --color-slate: var(--qaswa-slate);
+  --color-subtle: var(--qaswa-muted);
+  --color-line: var(--qaswa-border);
+
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --font-display: var(--font-heading-active);
+  --font-heading: var(--font-heading-active);
+  --font-sans: var(--font-body-active);
+
+  --radius-card: var(--radius-card);
+  --radius-frame: var(--radius-frame);
+  --radius-media: var(--radius-media);
+  --radius-pill: var(--radius-pill);
+  --radius-sm: calc(var(--radius) * 0.45);
+  --radius-md: calc(var(--radius) * 0.65);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.25);
+  --radius-2xl: var(--radius-frame);
+
+  --shadow-card: var(--shadow-card);
+  --shadow-card-hover: var(--shadow-card-hover);
+  --shadow-float: var(--shadow-float);
+  --shadow-hero-unit: var(--shadow-hero-unit);
+  --shadow-cta-orange: var(--shadow-cta-orange);
+  --shadow-nav: var(--shadow-nav);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  html {
+    background-color: var(--qaswa-white);
+    color: var(--qaswa-ink);
+    font-family: var(--font-body-active);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: var(--qaswa-white);
+    color: var(--qaswa-slate);
+    font-family: var(--font-body-active);
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    color: var(--qaswa-ink);
+    font-family: var(--font-heading-active);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--qaswa-blue);
+    outline-offset: 3px;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* 8px Base Grid & Container (max 1240px) */
+.container-qaswa {
+  width: 100%;
+  max-width: 1240px;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+}
+
+@media (min-width: 640px) {
+  .container-qaswa {
+    padding-inline: 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container-qaswa {
+    padding-inline: 2rem;
+  }
+}
+
+.section-spacing {
+  padding-block: 4.5rem; /* 72px mobile */
+}
+
+@media (min-width: 1024px) {
+  .section-spacing {
+    padding-block: 5.5rem;
+  }
+}
+
+/* Qaswa Typography Scale */
+.text-display-h1 {
+  font-family: var(--font-heading-active);
+  font-size: clamp(2.625rem, 7.5vw, 7.375rem);
+  line-height: 0.96;
+  letter-spacing: -0.035em;
+  font-weight: 800;
+}
+
+html[dir="rtl"] .text-display-h1 {
+  font-size: clamp(2.375rem, 6.2vw, 6rem);
+  line-height: 1.16;
+  letter-spacing: 0;
+  font-weight: 700;
+}
+
+.text-display-h2 {
+  font-family: var(--font-heading-active);
+  font-size: clamp(2rem, 3.5vw, 3.125rem);
+  line-height: 1.06;
+  letter-spacing: -0.03em;
+  font-weight: 800;
+}
+
+html[dir="rtl"] .text-display-h2 {
+  line-height: 1.22;
+  letter-spacing: 0;
+  font-weight: 700;
+}
+
+.text-display-h3 {
+  font-family: var(--font-heading-active);
+  font-size: clamp(1.375rem, 2.2vw, 1.875rem);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  font-weight: 700;
+}
+
+html[dir="rtl"] .text-display-h3 {
+  line-height: 1.34;
+  letter-spacing: 0;
+}
+
+.text-eyebrow {
+  font-family: var(--font-heading-active);
+  font-size: 0.78125rem;
+  line-height: 1.2;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+html[dir="rtl"] .text-eyebrow {
+  font-size: 0.875rem;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+/* Soft Surface Atmospherics */
+.hero-radial-glow {
+  background: radial-gradient(
+    54% 50% at 50% 48%,
+    rgba(43, 58, 158, 0.075) 0%,
+    rgba(242, 106, 33, 0.055) 46%,
+    rgba(246, 246, 244, 0) 100%
+  );
+}
+
+.cta-blue-pattern {
+  background-color: var(--qaswa-blue);
+  background-image:
+    radial-gradient(circle at 88% 18%, rgba(242, 106, 33, 0.24) 0%, transparent 45%),
+    radial-gradient(circle at 12% 85%, rgba(214, 36, 127, 0.16) 0%, transparent 42%),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.055) 1px, transparent 1px),
+    linear-gradient(45deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 36px 36px, 36px 36px;
+}
+
+.architectural-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(43, 58, 158, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(43, 58, 158, 0.045) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+@keyframes spinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spinSlow 18s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-spin-slow {
+    animation: none;
+  }
+}
+
+
+.home-hero-title {
+  font-size: clamp(2.25rem, 4.3vw, 4.15rem);
+  line-height: 1.04;
+  letter-spacing: -0.045em;
+}
+
+html[dir="rtl"] .home-hero-title {
+  line-height: 1.21;
+  letter-spacing: 0;
+}
+
+main section[id] {
+  scroll-margin-top: 5rem;
+}
+
+@media (min-width: 1024px) {
+  main section[id] {
+    scroll-margin-top: 7rem;
+  }
 }
