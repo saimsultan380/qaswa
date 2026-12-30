@@ -48,6 +48,9 @@ export async function generateMetadata({
     metadataBase: new URL(canonicalOrigin),
     title: t("title"),
     description: t("description"),
+    verification: {
+      google: "Dw3gP5mfDFrhCiLHTfypxEYcDb47CymVtHwTG-zrVyw",
+    },
     alternates: {
       canonical: pageUrl,
       languages: homeAlternates,
